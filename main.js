@@ -6,7 +6,7 @@
   const fine = matchMedia('(pointer: fine)').matches;
 
   /* ---------- Telegram: put the username here when it's known ---------- */
-  const TG = 'dessparate';                       // e.g. 'kozypot' → https://t.me/kozypot
+  const TG = 'dissonaatee';                       // e.g. 'kozypot' → https://t.me/kozypot
   d.querySelectorAll('[data-tg]').forEach(a => { if (TG) { a.href = 'https://t.me/' + TG; a.target = '_blank'; a.rel = 'noopener'; } });
   const tn = d.querySelector('[data-tgname]'); if (tn) tn.textContent = TG ? '@' + TG : '';
 
