@@ -9,7 +9,6 @@
   const TG = 'dessparate';                       // e.g. 'kozypot' → https://t.me/kozypot
   d.querySelectorAll('[data-tg]').forEach(a => { if (TG) { a.href = 'https://t.me/' + TG; a.target = '_blank'; a.rel = 'noopener'; } });
   const tn = d.querySelector('[data-tgname]'); if (tn) tn.textContent = TG ? '@' + TG : '';
-  d.querySelectorAll('[data-hint]').forEach(h => h.textContent = fine ? 'веди мышкой — пойдёт рябь' : 'проведи пальцем — пойдёт рябь');
 
   /* header turns solid after the hero */
   const top = d.querySelector('.top');
